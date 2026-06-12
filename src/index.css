@@ -4,3 +4,16 @@ body {
   font-family: sans-serif;
   background: #f9f9f9;
 }
+
+.status-message {
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+.status-message.loading {
+  color: #868e96;
+}
+.status-message.error {
+  color: #e64980;
+  font-weight: 600;
+}
